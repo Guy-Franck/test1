@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'univers des chiens</title>
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+</head>
+<header>
+    <img src="./dresseur.jpg" style="width: 100%; height: auto" alt="photo de Cesar Millan en compagnie de chiens">
+    <nav>
+        <ul>
+            <li>
+                <a href="./index.html">
+                    <b>accueil</b>
+                </a>
+            </li>
+            <li><a href="./présentation.html">
+                    <b>à propos</b>
+                </a>
+            </li>
+            <li><a href="./expérience.html">
+                    <b>expérience professionelle</b>
+                </a>
+            </li>
+            <li><a href="./cv.html">
+                    <b>cv</b>
+                </a>
+            </li>
+            <li><a href="./contact.html">
+                    <b>contact</b>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<!--Plutôt que de créer les sections sur la même page, j'ai fait de sorte à ce que chaque section me ramène vers une nouvelle page histoire de m'entrainer-->
+<!--je n'ai pas développé les sections expérience et présentation car j'ai voulu me limiter à 3 sections pour le moment-->
+<body>
+    <h1 id="title">comprendre les animaux</h1>
+    <iframe width="560" height="350" src="https://www.youtube.com/embed/1ln5lpH5Nf0?si=87oWN3tBiVrpGWla" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+<footer>
+    <p>&copy; <span id="currentYear"></span> Mon Site Web. Tous droits réservés.</p>
+</footer>
+<script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+</html>
